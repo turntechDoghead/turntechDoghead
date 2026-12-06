@@ -3,6 +3,7 @@
 <hr>
 
 <div align="center">
+<a href="https://www.homestuck.com/sweetbroandhellajeff/001">read the sweetest comic ever</a
 
 <img width="650" height="450" alt="3951" src="https://github.com/user-attachments/assets/e96a6f08-1a0a-498c-9e0f-8550bb20d279" />
 

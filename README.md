@@ -15,6 +15,8 @@
   
   <br>
   buoy shut the hell up and color my tree
+
+  the worlds 13 year old dave strider aka craig
 </details>
 
 </div>
